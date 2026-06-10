@@ -1,0 +1,30 @@
+data:
+  train_path: "data/train_FD001.txt"
+  test_path: "data/test_FD001.txt"
+  rul_path: "data/RUL_FD001.txt"
+
+preprocessing:
+  drop_sensors: ["s1", "s5", "s6", "s10", "s16", "s18", "s19"]
+  drop_ops: ["op1", "op2", "op3"]
+  rul_cap: 125
+  sequence_length: 50
+
+model:
+  path: "models/bilstm_attention_model.keras"
+  scaler_path: "models/scaler.pkl"
+  sensor_cols_path: "models/sensor_cols.json"
+  sensor_cols_with_hi_path: "models/sensor_cols_with_hi.json"
+  sensor_rul_corr_path: "models/sensor_rul_corr.json"
+
+precomputed:
+  y_test: "precomputed/y_test.npy"
+  y_pred: "precomputed/y_pred_final.npy"
+  attention: "precomputed/attention_weights.npy"
+  errors: "precomputed/errors.npy"
+
+evaluation:
+  test_size: 0.2
+  random_state: 42
+  rmse: 14.39
+  mae: 11.06
+  nasa_score: 311.98
