@@ -1,8 +1,8 @@
 numpy
 pandas
 scikit-learn
-tensorflow
-keras
+tensorflow>=2.16.1
+keras>=3.0.0
 gradio==4.44.0
 huggingface-hub==0.25.2
 joblib
