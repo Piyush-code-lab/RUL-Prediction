@@ -8,7 +8,7 @@ sdk_version: 4.44.0
 app_file: app.py
 pinned: false
 license: mit
-python_version: "3.10"
+python_version: "3.12"
 ---
 # ✈️ Aircraft Engine RUL Prediction
 ### Predictive Maintenance using BiLSTM + Attention + Health Index
