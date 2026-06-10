@@ -3,7 +3,7 @@ pandas
 scikit-learn
 tensorflow
 keras
-gradio
+gradio==4.44.0
 joblib
 pyyaml
 matplotlib
