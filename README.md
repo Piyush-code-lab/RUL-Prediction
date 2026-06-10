@@ -1,15 +1,3 @@
----
-title: RUL Prediction
-emoji: ✈️
-colorFrom: blue
-colorTo: indigo
-sdk: gradio
-sdk_version: 4.44.1
-app_file: app.py
-pinned: false
-license: mit
-python_version: "3.12"
----
 # ✈️ Aircraft Engine RUL Prediction
 ### Predictive Maintenance using BiLSTM + Attention + Health Index
 
@@ -21,7 +9,7 @@ python_version: "3.12"
 
 A production-grade deep learning pipeline for predicting the **Remaining Useful Life (RUL)** of aircraft engines from multivariate sensor time-series data. Built on NASA's CMAPSS dataset, this project combines Bidirectional LSTM with a custom attention mechanism and an engineered Health Index for interpretable, accurate predictive maintenance.
 
-**Live Demo:** [Hugging Face Spaces](#) *(link after deployment)*
+**Live Demo:** [Hugging Face Spaces](#) *https://huggingface.co/spaces/Piyush-code-lab/rul-prediction*
 
 ---
 
