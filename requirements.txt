@@ -4,6 +4,7 @@ scikit-learn
 tensorflow
 keras
 gradio==4.44.0
+huggingface-hub==0.25.2
 joblib
 pyyaml
 matplotlib
